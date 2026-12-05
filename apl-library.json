@@ -1,0 +1,20 @@
+{
+  "name": "yamlordereddictloader",
+  "package": "yamlordereddictloader",
+  "version": "1.0.0",
+  "title": "مكتبة yamlordereddictloader — مكتبة yamlordereddictloader للغة APL للغة APL",
+  "description": "مكتبة yamlordereddictloader للغة APL. كلمات عربية للغة APL تلف حزمة yamlordereddictloader.",
+  "entry": "yamlordereddictloader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yamlordereddictloader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yamlordereddictloader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yamlordereddictloader"
+}
